@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/*.json
+data/*.tmp
+data/*.bak
+data/*.corrupt-*
+!data/.gitkeep
+npm-debug.log*
